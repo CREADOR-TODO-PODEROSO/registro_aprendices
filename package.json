@@ -1,0 +1,30 @@
+{
+  "name": "sigma-mvp-backend",
+  "version": "1.0.0",
+  "description": "Backend REST para el módulo de registro de aprendices — SIGMA MVP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "sena",
+    "sigma",
+    "aprendices",
+    "registro"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "express-validator": "^7.1.0",
+    "multer": "^2.1.1",
+    "mysql2": "^3.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
